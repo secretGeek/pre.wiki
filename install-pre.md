@@ -21,7 +21,7 @@
   You have now loaded pre into your current session.
 
 
-3. **(OPTIONAL) For added bonus points: making dotting pre.ps1 part of your profile!**
+3. **(OPTIONAL) For added bonus points: make dotting pre.ps1 part of your profile!**
 
   If you don't know what a powershell profile is, then just ignore this step.
 
