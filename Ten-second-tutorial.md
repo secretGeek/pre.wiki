@@ -27,7 +27,7 @@ Save the text above as `Sample.txt.pre`
 
 Now, from powershell, run the "pre" command.
 
-You'll see that a file called `Sample.txt` has been created. 
+You'll see that a file called `Sample.txt` has been created, based on `Sample.txt.pre` 
 
 And it was created by evaluating any sections that were embedded in {*language*: :} tags.
 
