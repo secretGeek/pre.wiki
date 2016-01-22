@@ -6,7 +6,7 @@ No time now! [Do it later](clone-pre).
 
 ## 2. Create a text file that ends with ".pre"
 
-Use notepad to create a textfile with some embedded {language: blah blah :}.... um -- like this!!
+Use notepad to create a text-file with some embedded {language: blah blah :}.... um -- like this!!
 
     ## This is a simple markdown document
 
@@ -19,22 +19,42 @@ Use notepad to create a textfile with some embedded {language: blah blah :}.... 
     Hey -- there's a list of some current processes!!
 
 
-save it as Sample.txt.pre
+Save the text above as `Sample.txt.pre`
 
 
 
 ## 3. run "pre"
 
-Now, from powershell, run "pre"
+Now, from powershell, run the "pre" command.
 
-You'll see that Sample.txt is created. And it was created by evaluating any section that were embedded in {*language*: :} tags.
+You'll see that a file called `Sample.txt` has been created. 
+
+And it was created by evaluating any sections that were embedded in {*language*: :} tags.
+
+It might look something like this:
+
+
+    ## This is a simple markdown document
+
+    It also contains some dynamically rendered regions, using pre.
+
+
+    Handles  NPM(K)    PM(K)      WS(K) VM(M)   CPU(s)     Id ProcessName                                                     
+    -------  ------    -----      ----- -----   ------     -- -----------                                                     
+       1386     173   168220     140508   613 ...11.72   6040 chrome                                                          
+       1645     154   356904     133840  1085 4,206.77   9208 devenv                                                          
+       1000     115   244568     119356   834   391.58   2232 devenv                                                          
+       1040     115   236604     118040   815   411.72   7500 devenv                                                          
+       1277     133   259128     105988   865   491.78   3104 devenv                                                          
+
+    Hey -- there's a list of some current processes!!
 
 
 
 
 ## 4. It's not just for powershell... 
 
-In the example above we used a {powershell: blah blah :} block, to run interpreted powershell.
+In the example above we used a {**powershell**: blah blah :} block, to run interpreted powershell.
 
 But KNOW THIS my friend... 
 
@@ -42,7 +62,11 @@ But KNOW THIS my friend...
 
 **EXTENSIBLE**
 
-You can embed SQL, NimbleText Expressions.... and any thing else inside a .pre file.
+You can embed SQL, NimbleText Expressions.... and any thing else inside a `.pre` file.
+
+You can even embed.... *your* favorite language*!
+
+<small>Note: embedding your favorite language may require a pull request.</small>
 
 ## Done
 
