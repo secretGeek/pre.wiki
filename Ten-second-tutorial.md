@@ -6,9 +6,9 @@ No time now! [Do it later](install-pre).
 
 ## 2. Create a text file that ends with ".pre"
 
-Use notepad to create a text-file with some embedded {language: blah blah :}.... um -- like this!!
+Use notepad to create a text-file that contains some of these funny looking  {*language*: blah blah :} tag-thingies... like this:
 
-    ## This is a simple markdown document
+    ## Here is a simple markdown document
 
     It also contains some dynamically rendered regions, using pre.
 
@@ -34,10 +34,9 @@ And it was created by evaluating any sections that were embedded in {*language*:
 It might look something like this:
 
 
-    ## This is a simple markdown document
+    ## Here is a simple markdown document
 
     It also contains some dynamically rendered regions, using pre.
-
 
     Handles  NPM(K)    PM(K)      WS(K) VM(M)   CPU(s)     Id ProcessName                                                     
     -------  ------    -----      ----- -----   ------     -- -----------                                                     
@@ -62,11 +61,11 @@ But KNOW THIS my friend...
 
 **EXTENSIBLE**
 
-You can embed SQL, NimbleText Expressions.... and any thing else inside a `.pre` file.
+You can embed SQL, [NimbleText](http://nimbletext.com/) Expressions.... and any thing else you like, inside a `.pre` file.
 
 You can even embed.... *your* favorite language*!
 
-<small>Note: embedding your favorite language may require a pull request.</small>
+<small>(Note: embedding your favorite language may require a pull request. Unless it's powershell, SQL or NimbleText expressions.)</small>
 
 ## Done
 
