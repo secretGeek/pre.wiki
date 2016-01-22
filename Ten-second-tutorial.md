@@ -2,7 +2,7 @@ This is a really quick run through of using `pre` as your friendly code generato
 
 ## 1. get pre
 
-No time now! [Do it later](clone-pre).
+No time now! [Do it later](install-pre).
 
 ## 2. Create a text file that ends with ".pre"
 
