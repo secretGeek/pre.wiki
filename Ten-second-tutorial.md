@@ -1,4 +1,6 @@
-This is a really quick run through of using `pre` as your friendly code generator, document writer and general text mangler extraordinaire. Quick, only eight seconds left!
+This is a super quick run through of using `pre` as your friendly code generator, document writer and general text mangler extraordinaire! 
+
+Quick, only eight seconds left!
 
 ## 1. get pre
 
@@ -6,7 +8,7 @@ No time now! [Do it later](install-pre).
 
 ## 2. Create a text file that ends with ".pre"
 
-Use notepad to create a text-file that contains some of these funny looking  {*language*: blah blah :} tag-thingies... like this:
+Use notepad to create a text-file that contains some of these funny looking  {*language*: blah blah :} blocks... like this:
 
     ## Here is a simple markdown document
 
@@ -20,7 +22,6 @@ Use notepad to create a text-file that contains some of these funny looking  {*l
 
 
 Save the text above as `Sample.txt.pre`
-
 
 
 ## 3. run "pre"
