@@ -1,5 +1,5 @@
 ## the pre wiki!
 
-* [[Download and install]]
+* [Install Pre](install-pre)
 * [[Ten second tutorial]]
 * [[Ten minute tutorial]]
